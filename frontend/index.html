@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dicey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cal+Sans&family=Oswald:wght@200..700&family=Space+Grotesk:wght@300..700&family=Syne:wght@400..800&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="layout">
+  <div class="chatSection">
+    <h1>DICEY</h1>
+    <div id="userContainer"></div>
+    <div id="user">
+      <form id="formUser">
+        <input type="text" id="inputUser" /><button>Tell us your name</button>
+      </form>
+    </div>
+    <div id="message">
+      <form id="formMessage">
+        <input type="text" id="inputMessage" /><button>
+          You wanted to say something?
+        </button>
+      </form>
+    </div>
+    <h2>Message Board:</h2>
+    <ul id="messages"></ul>
+  </div>
+
+  <div class="gameSection">
+    <div class="container">
+      <h3>Get ready to roll the dice!</h3>
+      <p>To win roll an even 20</p>
+
+      <div class="dice">
+        <p id="player"></p>
+        <img class="diceImg" src="/assets/dice0.svg" alt="dice" />
+      </div>
+    </div>
+
+    <div class="container bottom">
+      <button type="button" id="rollBtn">ROLL</button>
+      <button type="button" id="resetBtn">NEW GAME</button>
+  </div>
+</div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+  </body>
+</html>
